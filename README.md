@@ -76,7 +76,7 @@ The following visualizations were created:
 - Different RAM and storage configurations are available.
 - Laptop ratings vary across products.
 - Price and rating can be compared to understand their relationship.
-- Some brands have higher average prices than others.
+- Some brands have higher average prices than otherrs.
 
 ## Project Files
 
